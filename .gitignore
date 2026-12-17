@@ -7,25 +7,96 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
+# Dependencies
+node_modules/
+**/node_modules/
+jspm_packages/
+
+# Build output
 dist
 dist-ssr
+build/Release
+.next
+out
+.nuxt
+.output
+.vite/
+.cache/
+.parcel-cache/
+
+# Local files
 *.local
+.DS_Store
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+server/.env
 
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
 .idea
-.DS_Store
 *.suo
 *.ntvs*
 *.njsproj
 *.sln
 *.sw?
-server/.env
-server/node_modules/
-#Environment variables and secrets
-.env.env.*
-!.env.example
-**/.env.*
-!**/.env.example
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Testing and coverage
+coverage/
+.nyc_output
+*.lcov
+.eslintcache
+.stylelintcache
+
+# Package manager
+.npm
+*.tgz
+.yarn-integrity
+.pnp.*
+.pnpm-store
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+
+# Other generated files
+*.tsbuildinfo
+.node_repl_history
+.grunt
+bower_components
+web_modules
+lib-cov
+.lock-wscript
+.vscode-test
+.firebase/
+.dynamodb/
+.serverless/
+.fusebox/
+.tern-port
+.docusaurus/
+.svelte-kit/
+.vuepress/dist
+.temp
+.astro/
+.turbo
+.nx/cache
+.nx/workspace-data
+.nx/migrate-runs
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*
+**/.vitepress/dist
+**/.vitepress/cache

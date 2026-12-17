@@ -1,16 +1,91 @@
-# React + Vite
+# CampusMate – Student Life Manager
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+CampusMate is a student life management platform designed to help students organize their academic activities in one place.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Dashboard for academic overview
+- Timetable management
+- Attendance tracking
+- Assignment management
+- Notes management
+- Exam scheduling
+- Calendar and notifications
+- Study Planner
+- Weekly study activity tracking
+- Progress tracking
+- AI Study Assistant (API integration pending)
 
-## React Compiler
+## Technology Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+**Frontend**
+- React.js
+- Vite
+- HTML
+- CSS
+- JavaScript
 
-## Expanding the ESLint configuration
+**Backend**
+- Node.js
+- Express.js
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Installation and Setup
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/roshani123-genz/campusmate-student-life-manager.git
+```
+
+### 2. Open Project Folder
+
+```bash
+cd campusmate-student-life-manager
+```
+
+### 3. Install Frontend Dependencies
+
+```bash
+npm install
+```
+
+### 4. Start Frontend
+
+```bash
+npm run dev
+```
+
+### 5. Start Backend
+
+Open another terminal:
+
+```bash
+cd server
+npm install
+node server.js
+```
+
+## Project Structure
+
+```text
+campusmate/
+├── src/
+│   ├── assets/
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+├── server/
+│   └── server.js
+├── public/
+├── package.json
+└── README.md
+```
+
+## Project Status
+
+CampusMate is currently under development. More features and improvements are planned.
+
+## Author
+
+Roshani Vishwakarma
